@@ -8,9 +8,8 @@
 // Disk cylinders go from 0 to 9999
 #define DISK_SIZE 9999
 
-/*
-    This function sorts the requests from smallest to largest.
-*/
+
+  //  This function sorts the requests from smallest to largest.
 void sortArray(int arr[])
 {
     for (int i = 0; i < REQUEST_COUNT - 1; i++)
@@ -152,12 +151,7 @@ int cscan(int requests[], int startHead)
 
 int main(int argc, char *argv[])
 {
-    /*
-        The program expects one command-line argument.
-
-        Example:
-        ./disk 5000
-    */
+    
     if (argc != 2)
     {
         printf("Usage: %s head_position\n", argv[0]);
